@@ -1,0 +1,2 @@
+Benvenuti nella wiki di Biblioteca di Classe. Leggi il readme.me per iniziare, qui verranno inserite delle guide che potrebbero risultare utili.
+![](https://user-images.githubusercontent.com/19609180/47618091-31007880-dacf-11e8-8a2e-66c30eedb934.png)
